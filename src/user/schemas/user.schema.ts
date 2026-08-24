@@ -6,14 +6,16 @@ export type UserDocument =HydratedDocument<User>;
 // TASK 7 : Create Schema for the user model
 @Schema()
 export class User{
-    @Prop()
+    @Prop({required:true})
     id:number
 
-    @Prop()
+    @Prop({required:true})
     name:string
-    @Prop()
+    
+    @Prop({required:true})
     email:string
-    @Prop()
+    
+    @Prop({required:true})
     password:string
 }
 
